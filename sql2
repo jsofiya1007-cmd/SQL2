@@ -1,0 +1,48 @@
+1.Create a College Table with columns like College Name,College Code,Courses,No of students per course. Insert values as needed. Write a query to get College Name which has "Mechatronics" course and also no of students  not lesser than 100.
+show databases;
+use college;
+show tables;
+create table college(
+college_name varchar(50)not null,
+college_code varchar(50) unique not null,
+course varchar(50)not null,
+number_of_students int(150)not null
+);
+select * from college;
+insert into college values(
+"kamarajar_univercity","CC_101","Bsc.IT",102),
+("Raja_college","CC_201","Mechatronics",124),
+("SMS_college","CC_301","BA.English",122),
+("Latha_college","CC_401","Bsc.physics",124),
+("pooja_college","CC_501","Bsc.ComputerScience",111),
+("Arasan_college","CC_601","Mechatronics",124);
+select * from college where course='Mechatronics' and number_of_students >= 100;
+
+2. Create a Shopping table and get the details of product which contains 500gms pack.
+show databases;
+use shopping;
+create table shops(
+shop_name varchar(100)not null,
+product_name varchar(50)unique not null,
+product_weight varchar(100)not null
+)
+select * from shops;
+insert into shops values(
+"amazon","Maida","500gms"),
+("flipkart","Atta","200gms"),
+("meesho","milk","500gms"),
+("Ajio","vercilly","400gms");
+
+
+select *from shops where product_weight =500
+
+
+
+
+
+
+
+
+
+
+
